@@ -1,6 +1,6 @@
 # Hi, I'm Salman 👋
 
-Computer Science student at **Northumbria University** (Newcastle, UK). I founded and lead two student tech communities there: **Claude Builder Club Northumbria**, the university's official Anthropic club and the first Anthropic-affiliated student club in the North East, and the **AWS Student Builder Group at Northumbria**, the university's first, set up in the program's first edition.
+Computer Science student at **Northumbria University** (Newcastle, UK). I founded the university's Claude Builder Club and its first official AWS society.
 
 ### Highlights
 - 🏆 **Winner, AWS Choice Award** at the first-ever AWS Hackathon at Northumbria (2026), for [AWS City](https://github.com/salman-abdulrazaq-ali/aws-city)
@@ -12,13 +12,11 @@ Computer Science student at **Northumbria University** (Newcastle, UK). I founde
 - 🌍 Youngest participant at the Student Energy Summit, COP28 (2023)
 - 📺 Featured live on **Bahrain TV** (national broadcaster) and in national and regional newspapers and media
 
-### Communities I founded
-- **[Claude Builder Club Northumbria](https://claudenorthumbria.com)**, Founder and President (2025 – present). I signed up the moment Anthropic announced the Claude Builder Club program and set up Northumbria's official club, the first at the university. I designed and built the club website, [claudenorthumbria.com](https://claudenorthumbria.com).
-- **AWS Student Builder Group Northumbria**, Founder and Group Leader, and **President, AWS Northumbria Society** (2026 – present). The first AWS Student Builder Group at Northumbria, set up in the program's first edition. I designed and built its website, awsnorthumbria.com (coming soon).
-
 ### Experience
-- **Founder & President**, Claude Builder Club Northumbria (2025 – present)
-- **Founder & Group Leader**, AWS Student Builder Group Northumbria, and **President**, AWS Northumbria Society (2026 – present)
+- **Founder & President**, [Claude Builder Club Northumbria](https://claudenorthumbria.com) (2025 – present)<br>
+  Northumbria's official Anthropic club and the first in the North East, founded in the program's first cohort. I built its website, [claudenorthumbria.com](https://claudenorthumbria.com)
+- **Founder & President**, AWS Northumbria Society, and **AWS Student Builder Group Leader** (2026 – present)<br>
+  Northumbria's first official AWS society. AWS chose me as its Student Builder Group ambassador, and we're a founding group in the program's first edition. I built its website, awsnorthumbria.com (coming soon)
 - **Cloud & Server Engineering Intern**, Bapco, Bahrain (2023 – 2024)
 - **Solutions Architect Intern**, Infonas, Manama (2023)
 
@@ -30,4 +28,4 @@ Computer Science student at **Northumbria University** (Newcastle, UK). I founde
   Sponsors: Marshall Wace (Platinum) · QRT (Platinum) · BidFX (Platinum) · Accenture · RS Group · Neptune North · Waterstons · Newton · MLH · Hackathons UK
 
 ### Connect
-[LinkedIn](https://www.linkedin.com/in/salman-abdulrazaq) · [Instagram](https://www.instagram.com/salman.abdulrazzaq) · [Claude Builder Club](https://claudenorthumbria.com)
+[LinkedIn](https://www.linkedin.com/in/salman-abdulrazaq) · [Instagram](https://www.instagram.com/salman.abdulrazzaq)
