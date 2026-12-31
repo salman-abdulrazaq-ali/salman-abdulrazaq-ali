@@ -15,7 +15,7 @@ Computer Science student at **Northumbria University** in Newcastle, UK. Founder
 ### My year in Claude Code
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/claude-code-2026-dark.svg">
-  <img src="assets/claude-code-2026-light.svg" alt="Orange heatmap of my daily Claude Code activity in 2026: 145 active days, 48.7B tokens, 1.4k sessions and a 23-day longest streak, as of 28 December" width="100%">
+  <img src="assets/claude-code-2026-light.svg" alt="Orange heatmap of my daily Claude Code activity in 2026: 145 active days, 48.7B tokens and a 23-day streak, as of 28 December" width="100%">
 </picture>
 
 ### Experience
