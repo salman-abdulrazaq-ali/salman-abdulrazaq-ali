@@ -12,6 +12,12 @@ Computer Science student at **Northumbria University** in Newcastle, UK. Founder
 - 🌍 **Youngest participant** at the Student Energy Summit, COP28 (2023)
 - 📺 Featured live on **Bahrain TV**, the national broadcaster, and in national and regional press
 
+### My year in Claude Code
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/claude-code-2026-dark.svg">
+  <img src="assets/claude-code-2026-light.svg" alt="Orange heatmap of my daily Claude Code activity in 2026: 145 active days, 48.7B tokens, 1.4k sessions and a 23-day longest streak, as of 28 December" width="100%">
+</picture>
+
 ### Experience
 - **Founder & President**, [Claude Builder Club Northumbria](https://claudenorthumbria.com) (2025 – present)<br>
   Founded Northumbria's official Anthropic club in the program's first cohort, the first Anthropic-affiliated student club in the North East. Designed and built [claudenorthumbria.com](https://claudenorthumbria.com)
